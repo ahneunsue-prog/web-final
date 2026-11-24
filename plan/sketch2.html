@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>영화 OST 페이지 스케치</title>
+
+  <style>
+    body {
+      background: #141e30;
+      color: white;
+      font-family: Arial, sans-serif;
+      margin: 0;
+    }
+
+    header {
+      background: #1f2b44;
+      padding: 25px;
+      text-align: center;
+    }
+
+    nav {
+      margin-top: 15px;
+      color: #b8c4d6;
+    }
+
+    main {
+      max-width: 900px;
+      margin: auto;
+      padding: 30px;
+    }
+
+    .intro {
+      text-align: center;
+      padding: 20px;
+    }
+
+    .intro p {
+      color: #b8c4d6;
+    }
+
+    .search {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 30px;
+    }
+
+    input {
+      flex: 1;
+      padding: 15px;
+      border: none;
+      border-radius: 5px;
+    }
+
+    button {
+      background: #4da3ff;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .music-card {
+      background: #1f2b44;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 20px;
+      margin-bottom: 15px;
+      border-radius: 10px;
+    }
+
+    .album {
+      width: 100px;
+      height: 100px;
+      background: #405471;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 8px;
+    }
+
+    .info {
+      flex: 1;
+    }
+
+    .info p {
+      color: #b8c4d6;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #b8c4d6;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Movie & Music</h1>
+    <nav>
+      홈　|　박스오피스　|　영화 OST　|　협업 페이지　|　소개
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="intro">
+      <h1>영화 OST 검색</h1>
+      <p>좋아하는 영화의 음악을 찾아보세요.</p>
+    </section>
+
+    <div class="search">
+      <input type="text" placeholder="영화 제목을 입력하세요 (예: Frozen)">
+      <button>검색</button>
+    </div>
+
+    <h2>검색 결과 - Frozen</h2>
+
+    <div class="music-card">
+      <div class="album">앨범 표지</div>
+      <div class="info">
+        <h3>Let It Go</h3>
+        <p>아티스트: Idina Menzel</p>
+        <p>앨범: Frozen Soundtrack</p>
+      </div>
+      <button>▶ 미리듣기</button>
+    </div>
+
+    <div class="music-card">
+      <div class="album">앨범 표지</div>
+      <div class="info">
+        <h3>Do You Want to Build a Snowman?</h3>
+        <p>아티스트: Kristen Bell 외</p>
+        <p>앨범: Frozen Soundtrack</p>
+      </div>
+      <button>▶ 미리듣기</button>
+    </div>
+
+    <div class="music-card">
+      <div class="album">앨범 표지</div>
+      <div class="info">
+        <h3>For the First Time in Forever</h3>
+        <p>아티스트: Kristen Bell, Idina Menzel</p>
+        <p>앨범: Frozen Soundtrack</p>
+      </div>
+      <button>▶ 미리듣기</button>
+    </div>
+
+  </main>
+
+  <footer>
+    Movie & Music | 음악 데이터 출처: iTunes Search API
+  </footer>
+
+</body>
+</html>
