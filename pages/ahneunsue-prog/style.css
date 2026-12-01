@@ -1,0 +1,99 @@
+/* 페이지 제목 */
+main h1 {
+  text-align: center;
+  font-size: 32px;
+}
+
+main > p {
+  text-align: center;
+  color: #64748b;
+}
+
+/* 검색창 */
+.search-box {
+  display: flex;
+  gap: 10px;
+  max-width: 600px;
+  margin: 30px auto;
+}
+
+.search-box input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #4da3ff;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+.search-box button {
+  padding: 14px 25px;
+  background: #4da3ff;
+  color: #141e30;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.search-box button:hover {
+  background: #2563eb;
+  color: white;
+}
+
+/* 검색 결과 격자 */
+.result {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(min(230px, 100%), 1fr));
+  gap: 20px;
+}
+
+/* 음악 카드 */
+.card {
+  min-width: 0;
+  background: #1f2b44;
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  overflow-wrap: anywhere;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px rgba(77, 163, 255, 0.4);
+}
+
+.card h3 {
+  color: #ffd54f;
+  margin-top: 0;
+}
+
+.card p {
+  color: #b8c4d6;
+}
+
+.card a {
+  color: #4da3ff;
+  text-decoration: none;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+/* 모바일 반응형 */
+@media (max-width: 480px) {
+  main h1 {
+    font-size: 26px;
+  }
+
+  .search-box button {
+    padding: 10px 15px;
+  }
+
+  .result {
+    grid-template-columns: 1fr;
+  }
+}

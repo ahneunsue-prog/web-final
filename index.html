@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Movie & Music</title>
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="board.css">
+</head>
+<body>
+
+  <header id="site-header"></header>
+
+  <main>
+    <h1>지금 상영 중</h1>
+
+    <!-- 검색 및 정렬 -->
+    <div class="toolbar">
+
+      <label for="q">영화 검색</label>
+      <input id="q" type="search"
+             placeholder="영화 제목을 입력하세요">
+
+      <label for="sort">정렬</label>
+      <select id="sort">
+        <option value="default">기본순</option>
+        <option value="rating">평점순</option>
+        <option value="title">제목순</option>
+        <option value="year">최신 개봉순</option>
+      </select>
+
+      <button id="clearLikes" type="button">
+        찜 모두 지우기
+      </button>
+
+    </div>
+
+    <!-- 영화 편수 및 찜 개수 -->
+    <p>
+      영화 <span id="count">0</span>편,
+      찜 <span id="likeCount">0</span>편
+    </p>
+
+    <!-- 영화 목록 -->
+    <section id="board" class="board"></section>
+
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="config.js"></script>
+  <script src="keys.js"></script>
+  <script src="sample.js"></script>
+  <script src="common.js"></script>
+  <script src="board.js"></script>
+
+</body>
+</html>

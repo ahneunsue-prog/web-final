@@ -1,0 +1,3 @@
+const KEYS = {
+  LASTFM_KEY: "f7991727b45f0f33f23255b550cfb6d6"
+};

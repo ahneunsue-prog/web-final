@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>영화 OST 검색</title>
+  <link rel="stylesheet" href="../../common.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header id="site-header"></header>
+
+  <main>
+    <h1>영화 OST 검색</h1>
+
+    <p>좋아하는 영화 속 음악을 찾아보세요.</p>
+
+    <div class="search-box">
+      <input id="q" type="search"
+             aria-label="OST 제목"
+             placeholder="OST 또는 음악 제목 입력">
+      <button id="searchBtn" type="button">검색</button>
+    </div>
+
+    <section id="result" class="result"></section>
+
+  </main>
+
+  <footer id="site-footer">
+    <p>자료 출처: Last.fm API (Last.fm)</p>
+  </footer>
+
+  <script src="../../config.js"></script>
+  <script src="keys.js"></script>
+  <script src="../../common.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>

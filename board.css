@@ -1,0 +1,289 @@
+/* 검색 및 정렬 도구 막대 */
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.toolbar input,
+.toolbar select,
+.toolbar button {
+  padding: 10px;
+  border: 1px solid #4da3ff;
+  border-radius: 8px;
+  background: #1f2b44;
+  color: white;
+  max-width: 100%;
+}
+
+/* 영화 카드 격자 */
+.board {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fill, minmax(min(160px, 100%), 1fr));
+  gap: 16px;
+}
+
+/* 영화 카드 */
+.card {
+  position: relative;
+  overflow: hidden;
+  background: #1f2b44;
+  border: 1px solid #344563;
+  border-radius: 12px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px rgba(77, 163, 255, 0.4);
+}
+
+.card a {
+  display: block;
+  color: white;
+  text-decoration: none;
+}
+
+/* 영화 포스터 */
+.card .poster {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+}
+
+/* 포스터가 없을 때 */
+.poster-fallback {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 2 / 3;
+  background: #344563;
+  color: white;
+  font-size: 40px;
+}
+
+.card h2 {
+  margin: 10px;
+  font-size: 16px;
+}
+
+.card .year {
+  margin: 10px;
+  color: #b8c4d6;
+  font-size: 14px;
+}
+
+/* 평점 배지 */
+.badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: #ffd54f;
+  color: #141e30;
+  border-radius: 20px;
+  padding: 4px 9px;
+  font-weight: bold;
+}
+
+/* 찜 버튼 */
+.like-btn {
+  display: block;
+  margin: 10px auto;
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.like-btn[aria-pressed="true"] {
+  color: #ff5a5f;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* 모바일 반응형 */
+@media (max-width: 480px) {
+  .toolbar input {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .board {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+}
+
+.card a {
+  position: relative;
+  z-index: 1;
+  pointer-events: auto;
+  cursor: pointer;
+}
+/* 검색 및 정렬 도구 막대 */
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.toolbar input,
+.toolbar select,
+.toolbar button {
+  padding: 10px;
+  border: 1px solid #4da3ff;
+  border-radius: 8px;
+  background: #1f2b44;
+  color: white;
+  max-width: 100%;
+}
+
+/* 영화 카드 격자 */
+.board {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fill, minmax(min(160px, 100%), 1fr));
+  gap: 16px;
+}
+
+/* 영화 카드 */
+.card {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: #1f2b44;
+  border: 1px solid #344563;
+  border-radius: 12px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px rgba(77, 163, 255, 0.4);
+}
+
+/* 영화 상세 연결 */
+.card .movie-link {
+  position: relative;
+  display: block;
+  flex: 1;
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* 영화 포스터 */
+.card .poster {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+}
+
+/* 포스터가 없을 때 */
+.poster-fallback {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 2 / 3;
+  background: #344563;
+  color: white;
+  font-size: 40px;
+}
+
+/* 영화 제목 */
+.card h2 {
+  margin: 10px;
+  font-size: 16px;
+  color: white;
+}
+
+/* 개봉 연도 */
+.card .year {
+  margin: 10px;
+  color: #b8c4d6;
+  font-size: 14px;
+}
+
+/* 평점 배지 */
+.badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: #ffd54f;
+  color: #141e30;
+  border-radius: 20px;
+  padding: 4px 9px;
+  font-weight: bold;
+  pointer-events: none;
+}
+
+/* 상세 보기 버튼 */
+.detail-btn {
+  position: relative;
+  display: block;
+  margin: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #4da3ff;
+  color: #141e30;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.detail-btn:hover {
+  background: #2563eb;
+  color: white;
+}
+
+/* 찜 버튼 */
+.like-btn {
+  position: relative;
+  display: block;
+  margin: 10px auto;
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.like-btn[aria-pressed="true"] {
+  color: #ff5a5f;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* 모바일 반응형 */
+@media (max-width: 480px) {
+  .toolbar input {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .board {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+}
+.card .badge {
+  pointer-events: none;
+}
+
+.like-btn {
+  position: relative;
+  z-index: 2;
+}

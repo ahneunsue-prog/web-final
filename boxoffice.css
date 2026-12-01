@@ -1,0 +1,184 @@
+/* boxoffice.css : 박스오피스(boxoffice.html) 전용 모양입니다.
+   지금은 수수한 기본 모양입니다. 내 사이트의 카드 디자인에 맞춰 바꿔 쓰세요. */
+
+.bo-note {
+  margin: 0 0 12px;
+  color: var(--muted);
+}
+
+/* 순위 목록: 한 줄에 순위, 표지, 글. 좁은 화면에서도 가로 스크롤 없음 */
+.boxoffice {
+  display: grid;
+  gap: 10px;
+  marg/* 박스오피스 안내 문구 */
+.bo-note {
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+/* 박스오피스 목록 */
+.boxoffice {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 15px;
+}
+
+/* 영화 카드 */
+.bo-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  background: #1f2b44;
+  color: white;
+  border-radius: 12px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.bo-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 15px rgba(77, 163, 255, 0.4);
+}
+
+/* 영화 순위 */
+.bo-rank {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 45px;
+  height: 45px;
+  background: #ffd54f;
+  color: #141e30;
+  border-radius: 50%;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* 영화 포스터 */
+.bo-poster {
+  width: 100px;
+  flex-shrink: 0;
+}
+
+.bo-poster img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* 포스터가 없을 때 */
+.bo-poster .poster-fallback {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 2 / 3;
+  background: #344563;
+  color: white;
+  border-radius: 8px;
+  font-size: 35px;
+}
+
+/* 영화 정보 */
+.bo-info {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.bo-info h2 {
+  margin: 0 0 12px;
+  color: white;
+  font-size: 20px;
+}
+
+.bo-info p {
+  margin: 6px 0;
+  color: #b8c4d6;
+  font-size: 14px;
+}
+
+.bo-info .bo-change {
+  color: #ffd54f;
+  font-weight: bold;
+}
+
+/* 모바일 반응형 */
+@media (max-width: 480px) {
+  .bo-item {
+    gap: 10px;
+    padding: 12px;
+    flex-wrap: wrap;
+  }
+
+  .bo-rank {
+    width: 30px;
+    height: 30px;
+    font-size: 16px;
+  }
+
+  .bo-poster {
+    width: 65px;
+  }
+
+  .bo-info h2 {
+    font-size: 16px;
+  }
+
+  .bo-info p {
+    font-size: 12px;
+  }
+}in: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.bo-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.bo-rank {
+  flex: 0 0 2rem;
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* 표지 칸: 지금은 대체 표지, 영화 포스터 매칭을 하면 <img class="poster">가 들어감 */
+.bo-poster {
+  flex: 0 0 64px;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.bo-poster .poster-fallback {
+  font-size: 1.5rem;
+}
+
+.bo-info {
+  flex: 1;
+  min-width: 0;          /* 긴 영화 제목이 줄을 바꾸게 */
+}
+
+.bo-info h2 {
+  margin: 0 0 2px;
+  font-size: 1.05rem;
+  line-height: 1.35;
+}
+
+.bo-info p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.bo-change {
+  font-weight: 600;
+}
