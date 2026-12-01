@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>기획서 : Movie & Music</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 25px;
+      background: #f4f6fa;
+      color: #222;
+      font-family: "Malgun Gothic", sans-serif;
+      line-height: 1.6;
+    }
+
+    header {
+      border-bottom: 3px solid #1f3a68;
+      margin-bottom: 20px;
+    }
+
+    h1, h2 {
+      color: #1f3a68;
+    }
+
+    h2 {
+      font-size: 20px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+
+    section {
+      background: white;
+      border: 1px solid #d4dbe6;
+      border-radius: 10px;
+      padding: 18px;
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+
+    .wide {
+      grid-column: 1 / -1;
+    }
+
+    .tbl {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      border: 1px solid #c9d2e0;
+      padding: 10px;
+      text-align: left;
+    }
+
+    th {
+      background: #e8eef7;
+    }
+
+    figure {
+      margin: 10px 0;
+    }
+
+    img {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    figcaption {
+      color: #555;
+      font-size: 14px;
+    }
+
+    @media (max-width: 760px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      body {
+        padding: 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>기말 프로젝트 기획서</h1>
+    <p>Movie &amp; Music</p>
+    <p>
+      https://ahneunsue-prog.github.io/web-final/plan/
+    </p>
+  </header>
+
+  <div class="grid">
+
+    <section id="s1">
+      <h2>1. 이름, GitHub 아이디, 사이트 이름</h2>
+      <ul>
+        <li>이름: 안은수</li>
+        <li>GitHub 아이디: ahneunsue-prog</li>
+        <li>사이트 이름: Movie &amp; Music</li>
+      </ul>
+    </section>
+
+    <section id="s2">
+      <h2>2. 누구를 위한 사이트와 영화 사이트 계획</h2>
+
+      <p>
+        영화와 영화 속 음악을 좋아하는 사람들을 위한
+        영화 및 음악 정보 제공 웹사이트
+      </p>
+
+      <ul>
+        <li>
+          보드: 현재 상영 중인 영화, 포스터,
+          평점, 검색, 정렬, 찜 기능
+        </li>
+
+        <li>
+          박스오피스: 어제 영화 순위 10편,
+          관객 수, 순위 변동, 포스터
+        </li>
+
+        <li>
+          상세: 영화 줄거리, 개봉일,
+          장르, 상영 시간
+        </li>
+      </ul>
+    </section>
+
+    <section id="s3" class="wide">
+      <h2>3. 플러스원 페이지: 영화 OST 검색</h2>
+
+      <p>
+        좋아하는 영화의 OST와 음악 정보를
+        검색할 수 있는 서비스
+      </p>
+
+      <div class="tbl">
+        <table>
+          <thead>
+            <tr>
+              <th>API</th>
+              <th>제공기관</th>
+              <th>대표 요청 주소</th>
+              <th>키 이름</th>
+              <th>키 발급 상태</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Last.fm API</td>
+              <td>Last.fm</td>
+              <td>
+                https://ws.audioscrobbler.com/2.0/?method=track.search&amp;track=Let%20It%20Go&amp;api_key=KEY&amp;format=json
+              </td>
+              <td>LASTFM_KEY</td>
+              <td>받음</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="s4">
+      <h2>4. 주소창 호출 결과</h2>
+
+      <p>
+        https://ws.audioscrobbler.com/2.0/?method=track.search&amp;track=Let%20It%20Go&amp;api_key=KEY&amp;format=json
+      </p>
+
+      <figure>
+        <img src="call.png" alt="API 주소창 호출 결과">
+        <figcaption>
+          음악 제목, 가수, 청취자 수 등의
+          JSON 응답 확인
+        </figcaption>
+      </figure>
+
+      <figure>
+        <img src="console.png" alt="콘솔 호출 결과">
+        <figcaption>
+          개발자 도구 Console에서 API fetch 응답 확인
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="s5">
+      <h2>5. 화면 스케치</h2>
+
+      <figure>
+        <img src="sketch-board.png" alt="영화 보드 스케치">
+        <figcaption>
+          영화 포스터와 평점, 검색, 정렬,
+          찜 기능을 갖춘 영화 보드
+        </figcaption>
+      </figure>
+
+      <figure>
+        <img src="sketch-plusone.png" alt="OST 검색 스케치">
+        <figcaption>
+          음악 검색창과 곡 제목, 가수,
+          청취자 수를 보여주는 음악 카드
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="s6">
+      <h2>6. 퍼뜨릴 계획과 받고 싶은 페이지</h2>
+
+      <ul>
+        <li>
+          누구에게: 영화와 음악에 관심 있는
+          같은 수업의 동료
+        </li>
+
+        <li>
+          왜 쓸모: 영화 정보와 관련 음악을
+          한 웹사이트에서 찾아볼 수 있음
+        </li>
+
+        <li>
+          받고 싶은 페이지: 영화 추천 또는
+          영화 원작 도서 검색 페이지
+        </li>
+      </ul>
+    </section>
+
+    <section id="s7">
+      <h2>7. 13~15주차 일정과 위험, 대안</h2>
+
+      <ul>
+        <li>
+          13주차: 영화 보드, 상세 페이지,
+          박스오피스 기능 구현
+        </li>
+
+        <li>
+          14주차: 영화 OST 검색 페이지 구현,
+          동료 페이지 교환 및 PR
+        </li>
+
+        <li>
+          15주차: 오류 수정, 모바일 화면 확인,
+          GitHub 배포 및 최종 제출
+        </li>
+
+        <li>
+          위험 1: API 로그인 및 연결 오류
+          → 샘플 데이터를 활용하고 API 연결 재확인
+        </li>
+
+        <li>
+          위험 2: 파일 경로 및 JavaScript 오류
+          → 개발자 도구와 폴더 구조를 확인하여 수정
+        </li>
+      </ul>
+    </section>
+
+  </div>
+
+</body>
+</html>
